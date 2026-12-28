@@ -101,8 +101,13 @@
   .cap { position: absolute; right: 16px; top: 16px; display: flex; gap: 8px; align-items: center; padding: 10px 14px; border-radius: 8px; background: #222; font-size: 15px; line-height: 1.4; box-shadow: 0 2px 8px #0006; font-variant-numeric: tabular-nums; }
   .cap::before { content: ""; width: 10px; height: 10px; border-radius: 5px; background: #f33; animation: blink 2s steps(1) infinite; }
   @keyframes blink { 50% { background: #811; } }
-  .cap button { border: 0; cursor: pointer; padding: 6px 12px; border-radius: 5px; background: #4b4d55; color: #fff; font-size: 14px; white-space: nowrap; }
-  .cap button:hover { background: #63656f; } .cap button:active { translate: 0 1px; }
+  .cap button { position: relative; border: 0; cursor: pointer; margin-left: 6px; padding: 11px 20px; border-radius: 8px; background: var(--grab); color: var(--ink); font-size: 17px; font-weight: 800; white-space: nowrap; }
+  .cap button:hover { background: #fff; } .cap button:active { translate: 0 1px; }
+  .stage:not(.tried) .cap button { animation: ring 1.6s ease-out infinite; }
+  @keyframes ring { from { box-shadow: 0 0 0 0 var(--grab); } 70%, to { box-shadow: 0 0 0 16px transparent; } }
+  .hint { position: absolute; right: 0; top: calc(100% + 16px); padding: 8px 14px; border-radius: 8px; background: #fff; color: var(--ink); font-size: 16px; font-weight: 700; pointer-events: none; }
+  .hint::before { content: ""; position: absolute; right: 52px; top: -7px; border: solid transparent; border-width: 0 8px 8px; border-bottom-color: #fff; }
+  .tried .hint { display: none; }
   .cap button:focus-visible { outline-color: var(--grab); }
   .hid .cap { inset: 0; border-radius: 0; flex-wrap: wrap; justify-content: center; align-content: center; box-shadow: none; }
 
@@ -180,7 +185,7 @@
     .job { grid-template-columns: 96px 1fr; gap: 12px; } .job > img { width: 96px; height: 64px; }
     .app { padding: 20px 16px; }
     .stage { height: 440px; } .stage > p { left: 22px; top: 32%; right: 22px; }
-    .cap { left: 12px; right: 12px; top: 12px; flex-wrap: wrap; font-size: 14px; }
+    .cap { left: 12px; right: 12px; top: 12px; flex-wrap: wrap; font-size: 14px; } .hint { right: auto; left: 28px; }
     .hid .live { inset: calc(100% - 178px) 14px 14px calc(100% - 294px); }
     .cmp span { font-size: 12px; padding: 4px 8px; bottom: 10px; } .cmp span:nth-of-type(1) { left: 10px; } .cmp span:nth-of-type(2) { right: 10px; }
     .post { grid-template-columns: 1fr 1fr; }
@@ -238,7 +243,7 @@
     <div class="top"><h2>라이브는 숨겨 두고 캡처하세요</h2><p class="lead">"숨기고 캡처"를 누르면 탭 소리를 끄고 작은 창으로 옮깁니다. HLS 방송은 숨긴 동안에도 가장 높은 화질로 고정됩니다.</p></div>
     <div class="stage" id="stage">
       <p>캡처는 계속됩니다.<br>하던 일을 하세요.</p>
-      <div class="live"><img src="img/beach.webp" alt="위에서 내려다본 해변의 라이브 화면"><div class="cap"><span id="capText">캡처 중 12:41 · 725.7 MB · 1080p</span><button type="button" id="hide">숨기고 캡처</button></div></div>
+      <div class="live"><img src="img/beach.webp" alt="위에서 내려다본 해변의 라이브 화면"><div class="cap"><span id="capText">캡처 중 12:41 · 725.7 MB · 1080p</span><button type="button" id="hide">숨기고 캡처</button><span class="hint">눌러 보세요</span></div></div>
     </div>
   </div>
 </section>
@@ -324,13 +329,13 @@ function fly(img, delay = 0) {
 const nudge = () => { $('toast').textContent = 'Alt 키를 누른 채 클릭해 보세요'; $('toast').hidden = false; clearTimeout(timer); timer = setTimeout(() => { $('toast').hidden = true; }, 2500); };
 
 const wall = document.querySelector('.hero > img');
-wall.onclick = e => {
+const onWall = e => {
   if (!e.altKey && !touch) return nudge();
   e.preventDefault(); fly(wall);
   setTimeout(saved, still ? 0 : 420, [{ img: wall.src, name: wall.dataset.name, info: wall.dataset.info }], '저장됨 (1개)');
 };
 const shots = [...$('post').children], TITLE = '겨울에서 여름까지';
-$('post').onclick = e => {
+const onPost = e => {
   const hit = e.target.closest('button');
   if (!hit) return;
   const byKey = !e.detail; // Enter on a focused picture
@@ -344,8 +349,14 @@ $('post').onclick = e => {
   setTimeout(saved, still ? 0 : 420 + list.length * 60, files, `저장됨 (${list.length}개)`);
 };
 
+// First on the window, so the page's own trial answers also when the extension is installed.
+addEventListener('click', e => {
+  const run = e.target === wall ? onWall : e.target.closest?.('#post') && onPost;
+  if (run) { e.stopImmediatePropagation(); run(e); }
+}, true);
+
 $('cmp').querySelector('input').oninput = e => $('cmp').style.setProperty('--x', e.target.value + '%');
-$('hide').onclick = () => { $('hide').textContent = $('stage').classList.toggle('hid') ? '화면 되돌리기' : '숨기고 캡처'; };
+$('hide').onclick = () => { $('stage').classList.add('tried'); $('hide').textContent = $('stage').classList.toggle('hid') ? '화면 되돌리기' : '숨기고 캡처'; };
 
 // The two mock-ups that count, in the words the extension uses.
 let got = 82.7, sec = 761;
