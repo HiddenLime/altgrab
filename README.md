@@ -1,18 +1,40 @@
-# AltGrab
+<a href="https://hiddenlime.github.io/altgrab/"><img src="docs/img/github/hero.jpg" alt="영상도 사진도 Alt+클릭하면 저장됩니다" width="100%"></a>
 
-Two extensions for Microsoft Edge. [See what they do](https://hiddenlime.github.io/altgrab/) (in Korean).
+<h3 align="center"><a href="https://microsoftedge.microsoft.com/addons/detail/jhjonpcppnmipepkidaijlpgnphlpcin">영상 확장 받기</a> &nbsp;·&nbsp; <a href="https://microsoftedge.microsoft.com/addons/detail/kdenafdgbbldpodmanigiomenebhoige">사진 확장 받기</a> &nbsp;·&nbsp; <a href="https://hiddenlime.github.io/altgrab/">직접 해 보기</a></h3>
 
-- **[AltGrab Video](https://microsoftedge.microsoft.com/addons/detail/jhjonpcppnmipepkidaijlpgnphlpcin)** — Alt+click a video to save it as mp4.
-- **[AltGrab Image](https://microsoftedge.microsoft.com/addons/detail/kdenafdgbbldpodmanigiomenebhoige)** — Alt+click an image to save it at its original size.
+<p align="center">Microsoft Edge용 무료 확장 · 계정, 광고, 추적 없음 · <a href="#english">English</a></p>
 
-This repository holds the [privacy policy](PRIVACY.md) and takes questions and bug reports in [Issues](../../issues). When you report a problem, please say which site it happened on and what message you saw. Do not post private links.
+<a href="https://microsoftedge.microsoft.com/addons/detail/jhjonpcppnmipepkidaijlpgnphlpcin"><img src="docs/img/github/video.jpg" alt="AltGrab Video: 보던 영상이 옆 탭에서 mp4로 저장됩니다" width="100%"></a>
 
-Both extensions are free. If they help you, you can [support HiddenLime on Buy Me a Coffee](https://buymeacoffee.com/hiddenlime). ☕
+<a href="https://microsoftedge.microsoft.com/addons/detail/jhjonpcppnmipepkidaijlpgnphlpcin"><img src="docs/img/github/live.jpg" alt="AltGrab Video: 라이브는 숨겨 두고 캡처합니다" width="100%"></a>
 
-AltGrab Video includes [Mediabunny](https://github.com/Vanilagy/mediabunny) 1.66.8 (MPL-2.0), unmodified.
+<a href="https://microsoftedge.microsoft.com/addons/detail/kdenafdgbbldpodmanigiomenebhoige"><img src="docs/img/github/image.jpg" alt="AltGrab Image: 작은 사진을 눌러도 큰 원본으로 저장합니다" width="100%"></a>
+
+<a href="https://microsoftedge.microsoft.com/addons/detail/kdenafdgbbldpodmanigiomenebhoige"><img src="docs/img/github/post.jpg" alt="AltGrab Image: Alt+Shift+클릭하면 페이지의 사진을 모두 저장합니다" width="100%"></a>
+
+### 저장할 수 없는 영상
+
+YouTube는 지원하지 않습니다. DRM으로 보호된 영상도 저장할 수 없습니다. 직접 만들었거나 저장해도 된다고 허락받은 콘텐츠만 저장해 주세요.
+
+### 문의와 후원
+
+- 문의와 오류 신고: [Issues](../../issues)에 어느 사이트에서 어떤 문구가 나왔는지 적어 주세요. 비공개 링크는 올리지 마세요.
+- [개인정보처리방침](PRIVACY.md)
+- 도움이 됐다면 [Buy Me a Coffee](https://buymeacoffee.com/hiddenlime)에서 후원할 수 있습니다. ☕
 
 ---
 
-Microsoft Edge용 확장 두 가지입니다. 영상은 **[AltGrab Video](https://microsoftedge.microsoft.com/addons/detail/jhjonpcppnmipepkidaijlpgnphlpcin)**, 이미지는 **[AltGrab Image](https://microsoftedge.microsoft.com/addons/detail/kdenafdgbbldpodmanigiomenebhoige)**로 Alt+클릭해 저장합니다. [소개 페이지](https://hiddenlime.github.io/altgrab/)에서 직접 해 볼 수 있습니다. [개인정보처리방침](PRIVACY.md) · 문의와 오류 신고는 [Issues](../../issues)에 남겨 주세요.
+## English
 
-두 확장 모두 무료입니다. 도움이 됐다면 [Buy Me a Coffee](https://buymeacoffee.com/hiddenlime)에서 후원할 수 있습니다. ☕
+Two free extensions for Microsoft Edge.
+
+- **[AltGrab Video](https://microsoftedge.microsoft.com/addons/detail/jhjonpcppnmipepkidaijlpgnphlpcin)**: Alt+click a video to save it as mp4.
+- **[AltGrab Image](https://microsoftedge.microsoft.com/addons/detail/kdenafdgbbldpodmanigiomenebhoige)**: Alt+click an image to save it at its original size.
+
+YouTube and DRM-protected video are not supported. Please save only content you own or have permission to keep.
+
+Questions and bug reports go to [Issues](../../issues): please say which site it happened on and what message you saw. Do not post private links. See also the [privacy policy](PRIVACY.md). If the extensions help you, you can [support HiddenLime on Buy Me a Coffee](https://buymeacoffee.com/hiddenlime). ☕
+
+---
+
+<sub>AltGrab Video includes [Mediabunny](https://github.com/Vanilagy/mediabunny) 1.66.8 (MPL-2.0), unmodified. Photos: Rodion Kutsaev, Sarah Bürvenich, Julien Moreau, Ali Inay, Paula Vermeulen, Rosan Harmens, Dominik Schröder, Padurariu Alexandru on Unsplash.</sub>
