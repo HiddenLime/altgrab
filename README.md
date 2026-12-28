@@ -2,7 +2,7 @@
 
 <h3 align="center"><a href="https://microsoftedge.microsoft.com/addons/detail/jhjonpcppnmipepkidaijlpgnphlpcin">영상 확장 받기</a> &nbsp;·&nbsp; <a href="https://microsoftedge.microsoft.com/addons/detail/kdenafdgbbldpodmanigiomenebhoige">사진 확장 받기</a> &nbsp;·&nbsp; <a href="https://hiddenlime.github.io/altgrab/">직접 해 보기</a></h3>
 
-<p align="center">Microsoft Edge용 무료 확장 · 계정, 광고, 추적 없음 · <a href="#english">English</a></p>
+<p align="center">Microsoft Edge용 무료 확장 · <b>Chrome 버전도 곧 나옵니다</b> · 계정, 광고, 추적 없음 · <a href="#english">English</a></p>
 
 <a href="https://microsoftedge.microsoft.com/addons/detail/jhjonpcppnmipepkidaijlpgnphlpcin"><img src="docs/img/github/video.jpg" alt="AltGrab Video: 보던 영상이 옆 탭에서 mp4로 저장됩니다" width="100%"></a>
 
@@ -26,7 +26,7 @@ YouTube는 지원하지 않습니다. DRM으로 보호된 영상도 저장할 �
 
 ## English
 
-Two free extensions for Microsoft Edge.
+Two free extensions for Microsoft Edge. **Chrome versions are coming soon.**
 
 - **[AltGrab Video](https://microsoftedge.microsoft.com/addons/detail/jhjonpcppnmipepkidaijlpgnphlpcin)**: Alt+click a video to save it as mp4.
 - **[AltGrab Image](https://microsoftedge.microsoft.com/addons/detail/kdenafdgbbldpodmanigiomenebhoige)**: Alt+click an image to save it at its original size.
