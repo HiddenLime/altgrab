@@ -1,16 +1,16 @@
 <a href="https://hiddenlime.github.io/altgrab/"><img src="docs/img/github/hero.jpg" alt="영상도 사진도 Alt+클릭하면 저장됩니다" width="100%"></a>
 
-<h3 align="center"><a href="https://microsoftedge.microsoft.com/addons/detail/jhjonpcppnmipepkidaijlpgnphlpcin">영상 확장 받기</a> &nbsp;·&nbsp; <a href="https://microsoftedge.microsoft.com/addons/detail/kdenafdgbbldpodmanigiomenebhoige">사진 확장 받기</a> &nbsp;·&nbsp; <a href="https://hiddenlime.github.io/altgrab/">직접 해 보기</a></h3>
+<h3 align="center">영상 확장: <a href="https://microsoftedge.microsoft.com/addons/detail/jhjonpcppnmipepkidaijlpgnphlpcin">Edge</a> · <a href="https://chromewebstore.google.com/detail/jdmekkbjjmopgkniofnjjgoipbjbjdck">Chrome</a> &nbsp;|&nbsp; 사진 확장: <a href="https://microsoftedge.microsoft.com/addons/detail/kdenafdgbbldpodmanigiomenebhoige">Edge</a> · <a href="https://chromewebstore.google.com/detail/dfakkhcgkpopliacbknigbljampjajcj">Chrome</a> &nbsp;|&nbsp; <a href="https://hiddenlime.github.io/altgrab/">직접 해 보기</a></h3>
 
-<p align="center">Microsoft Edge용 무료 확장 · <b>Chrome 버전도 곧 나옵니다</b> · 계정, 광고, 추적 없음 · <a href="#english">English</a></p>
+<p align="center">Microsoft Edge와 Google Chrome용 무료 확장 · 계정, 광고, 추적 없음 · <a href="#english">English</a></p>
 
-<a href="https://microsoftedge.microsoft.com/addons/detail/jhjonpcppnmipepkidaijlpgnphlpcin"><img src="docs/img/github/video.jpg" alt="AltGrab Video: 보던 영상이 옆 탭에서 mp4로 저장됩니다" width="100%"></a>
+<a href="https://hiddenlime.github.io/altgrab/"><img src="docs/img/github/video.jpg" alt="AltGrab Video: 보던 영상이 옆 탭에서 mp4로 저장됩니다" width="100%"></a>
 
-<a href="https://microsoftedge.microsoft.com/addons/detail/jhjonpcppnmipepkidaijlpgnphlpcin"><img src="docs/img/github/live.jpg" alt="AltGrab Video: 라이브는 숨겨 두고 캡처합니다" width="100%"></a>
+<a href="https://hiddenlime.github.io/altgrab/"><img src="docs/img/github/live.jpg" alt="AltGrab Video: 라이브는 숨겨 두고 캡처합니다" width="100%"></a>
 
-<a href="https://microsoftedge.microsoft.com/addons/detail/kdenafdgbbldpodmanigiomenebhoige"><img src="docs/img/github/image.jpg" alt="AltGrab Image: 작은 사진을 눌러도 큰 원본으로 저장합니다" width="100%"></a>
+<a href="https://hiddenlime.github.io/altgrab/"><img src="docs/img/github/image.jpg" alt="AltGrab Image: 작은 사진을 눌러도 큰 원본으로 저장합니다" width="100%"></a>
 
-<a href="https://microsoftedge.microsoft.com/addons/detail/kdenafdgbbldpodmanigiomenebhoige"><img src="docs/img/github/post.jpg" alt="AltGrab Image: Alt+Shift+클릭하면 페이지의 사진을 모두 저장합니다" width="100%"></a>
+<a href="https://hiddenlime.github.io/altgrab/"><img src="docs/img/github/post.jpg" alt="AltGrab Image: Alt+Shift+클릭하면 페이지의 사진을 모두 저장합니다" width="100%"></a>
 
 ### 저장할 수 없는 영상
 
@@ -26,10 +26,10 @@ YouTube는 지원하지 않습니다. DRM으로 보호된 영상도 저장할 �
 
 ## English
 
-Two free extensions for Microsoft Edge. **Chrome versions are coming soon.**
+Two free extensions for Microsoft Edge and Google Chrome.
 
-- **[AltGrab Video](https://microsoftedge.microsoft.com/addons/detail/jhjonpcppnmipepkidaijlpgnphlpcin)**: Alt+click a video to save it as mp4.
-- **[AltGrab Image](https://microsoftedge.microsoft.com/addons/detail/kdenafdgbbldpodmanigiomenebhoige)**: Alt+click an image to save it at its original size.
+- **AltGrab Video** ([Edge](https://microsoftedge.microsoft.com/addons/detail/jhjonpcppnmipepkidaijlpgnphlpcin) · [Chrome](https://chromewebstore.google.com/detail/jdmekkbjjmopgkniofnjjgoipbjbjdck)): Alt+click a video to save it as mp4.
+- **AltGrab Image** ([Edge](https://microsoftedge.microsoft.com/addons/detail/kdenafdgbbldpodmanigiomenebhoige) · [Chrome](https://chromewebstore.google.com/detail/dfakkhcgkpopliacbknigbljampjajcj)): Alt+click an image to save it at its original size.
 
 YouTube and DRM-protected video are not supported. Please save only content you own or have permission to keep.
 

@@ -3,12 +3,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AltGrab · 영상과 사진을 Alt+클릭으로 저장</title>
-<meta name="description" content="보고 있는 영상과 사진을 Alt+클릭으로 저장하는 Edge 확장. 무료이고 계정이 필요 없습니다.">
+<meta name="description" content="보고 있는 영상과 사진을 Alt+클릭으로 저장하는 Edge·Chrome 확장. 무료이고 계정이 필요 없습니다.">
 <link rel="canonical" href="https://hiddenlime.github.io/altgrab/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hiddenlime.github.io/altgrab/">
 <meta property="og:title" content="AltGrab · 영상과 사진을 Alt+클릭으로 저장">
-<meta property="og:description" content="보던 페이지에서 바로 저장하는 무료 Edge 확장">
+<meta property="og:description" content="보던 페이지에서 바로 저장하는 무료 Edge·Chrome 확장">
 <meta property="og:image" content="https://hiddenlime.github.io/altgrab/img/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#fecb00">
@@ -55,9 +55,11 @@
   .hero .try { font-weight: 800; margin-top: 14px; }
   .touch { display: none; }
   .get { display: flex; flex-wrap: wrap; gap: 12px; }
-  .get a { display: flex; align-items: center; gap: 10px; padding: 12px 22px 12px 14px; border-radius: 10px; background: var(--ink); color: #fff; font-size: 18px; font-weight: 700; text-decoration: none; }
-  .get a:hover { background: #33363f; } .get a:active { translate: 0 1px; }
-  .get img { width: 30px; height: 30px; }
+  .get span { display: flex; flex-wrap: wrap; align-items: center; padding: 8px 8px 8px 14px; border-radius: 12px; background: var(--ink); color: #fff; font-size: 18px; font-weight: 700; }
+  .get a { display: flex; align-items: center; gap: 7px; padding: 8px 14px 8px 10px; border-radius: 8px; background: #fff; color: var(--ink); text-decoration: none; } .get span > img { margin-right: 8px; } .get span > a { margin-left: 8px; } .get b + a { margin-left: 16px; }
+  .get a:hover { background: var(--mist); } .get a:active { translate: 0 1px; } 
+  .get img { width: 30px; height: 30px; } .get a img { width: 24px; height: 24px; }
+  @media (max-width: 480px) { .get span { font-size: 15px; padding: 7px; } .get b { display: none; } .get span > img { width: 26px; height: 26px; margin-right: 6px; } .get span > a { gap: 5px; padding: 10px 10px 10px 8px; margin-left: 6px; } }
 
   /* What saving looked like before */
   .steps li { font-size: clamp(26px, 3.5vw, 48px); font-weight: 700; letter-spacing: -.035em; line-height: 1.2; padding: 17px 0; border-bottom: 1px solid var(--line); color: #8b909b; }
@@ -203,9 +205,9 @@
   <div class="wrap">
     <nav aria-label="페이지 안 이동"><a class="brand" href="#"><img src="img/logo-video.svg" alt=""><img src="img/logo-image.svg" alt="">AltGrab</a><a href="#video">영상</a><a href="#image">사진</a><a href="#all">전체 기능</a><a href="#privacy">개인정보</a></nav>
     <h1>영상도 사진도<br><kbd class="a">Alt</kbd>+클릭하면<br>저장됩니다</h1>
-    <p>AltGrab은 Edge에 넣어 쓰는 무료 확장입니다. 보던 페이지에서 바로 저장하고, 파일 이름은 글 제목으로 붙입니다.</p>
+    <p>AltGrab은 Edge와 Chrome에 넣어 쓰는 무료 확장입니다. 보던 페이지에서 바로 저장하고, 파일 이름은 글 제목으로 붙입니다.</p>
     <p class="try"><span class="mouse">이 노란 벽을 Alt+클릭해 보세요.</span><span class="touch">이 노란 벽을 눌러 보세요. 확장은 PC에서 씁니다.</span></p>
-    <p class="get"><a href="https://microsoftedge.microsoft.com/addons/detail/jhjonpcppnmipepkidaijlpgnphlpcin"><img src="img/logo-video.svg" alt="">영상 확장 받기</a><a href="https://microsoftedge.microsoft.com/addons/detail/kdenafdgbbldpodmanigiomenebhoige"><img src="img/logo-image.svg" alt="">사진 확장 받기</a></p>
+    <p class="get"><span><img src="img/logo-video.svg" alt="">영상 확장<b>&nbsp;받기</b><a href="https://microsoftedge.microsoft.com/addons/detail/jhjonpcppnmipepkidaijlpgnphlpcin" aria-label="영상 확장, Edge 스토어에서 받기"><img src="img/edge.png" alt="">Edge</a><a href="https://chromewebstore.google.com/detail/jdmekkbjjmopgkniofnjjgoipbjbjdck" aria-label="영상 확장, Chrome 스토어에서 받기"><img src="img/chrome.png" alt="">Chrome</a></span><span><img src="img/logo-image.svg" alt="">사진 확장<b>&nbsp;받기</b><a href="https://microsoftedge.microsoft.com/addons/detail/kdenafdgbbldpodmanigiomenebhoige" aria-label="사진 확장, Edge 스토어에서 받기"><img src="img/edge.png" alt="">Edge</a><a href="https://chromewebstore.google.com/detail/dfakkhcgkpopliacbknigbljampjajcj" aria-label="사진 확장, Chrome 스토어에서 받기"><img src="img/chrome.png" alt="">Chrome</a></span></p>
   </div>
 </section>
 
@@ -291,8 +293,8 @@
 
 <section class="close">
   <div class="wrap">
-    <h2>Edge 스토어에서 무료로</h2><p>영상과 사진 확장은 따로 설치하고, 필요한 것만 써도 됩니다. 후원하지 않아도 모든 기능을 쓸 수 있습니다. Chrome 버전도 이어서 나옵니다.</p>
-    <p class="get"><a href="https://microsoftedge.microsoft.com/addons/detail/jhjonpcppnmipepkidaijlpgnphlpcin"><img src="img/logo-video.svg" alt="">영상 확장 받기</a><a href="https://microsoftedge.microsoft.com/addons/detail/kdenafdgbbldpodmanigiomenebhoige"><img src="img/logo-image.svg" alt="">사진 확장 받기</a></p>
+    <h2>Edge와 Chrome에서 무료로</h2><p>영상과 사진 확장은 따로 설치하고, 필요한 것만 써도 됩니다. 후원하지 않아도 모든 기능을 쓸 수 있습니다.</p>
+    <p class="get"><span><img src="img/logo-video.svg" alt="">영상 확장<b>&nbsp;받기</b><a href="https://microsoftedge.microsoft.com/addons/detail/jhjonpcppnmipepkidaijlpgnphlpcin" aria-label="영상 확장, Edge 스토어에서 받기"><img src="img/edge.png" alt="">Edge</a><a href="https://chromewebstore.google.com/detail/jdmekkbjjmopgkniofnjjgoipbjbjdck" aria-label="영상 확장, Chrome 스토어에서 받기"><img src="img/chrome.png" alt="">Chrome</a></span><span><img src="img/logo-image.svg" alt="">사진 확장<b>&nbsp;받기</b><a href="https://microsoftedge.microsoft.com/addons/detail/kdenafdgbbldpodmanigiomenebhoige" aria-label="사진 확장, Edge 스토어에서 받기"><img src="img/edge.png" alt="">Edge</a><a href="https://chromewebstore.google.com/detail/dfakkhcgkpopliacbknigbljampjajcj" aria-label="사진 확장, Chrome 스토어에서 받기"><img src="img/chrome.png" alt="">Chrome</a></span></p>
     <footer><a href="https://github.com/HiddenLime/altgrab/blob/main/PRIVACY.md">개인정보 안내</a> · <a href="https://github.com/HiddenLime/altgrab/issues">문의와 문제 신고</a> · <a href="https://buymeacoffee.com/hiddenlime">후원하기</a><br>직접 만들었거나 저장해도 된다고 허락받은 콘텐츠만 저장해 주세요.<br>AltGrab Video는 <a href="https://github.com/Vanilagy/mediabunny">Mediabunny</a>(MPL-2.0)를 씁니다. 글자: Noto Sans KR(OFL 1.1). 사진: Unsplash의 Rodion Kutsaev, Sarah Bürvenich, Julien Moreau, Ali Inay, Paula Vermeulen, Rosan Harmens, Dominik Schröder, Padurariu Alexandru</footer>
   </div>
 </section>
